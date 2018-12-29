@@ -6,6 +6,4 @@ Popraviti bagove vezane za boostere, implementirati random pojavljivanje na staz
 
 [29.12.18] Zavrseno, implementirani boostovi, skik preko zida na pokupljen boost, ispisivanje score-a na ekranu.
 
-!(http://prntscr.com/m11q22)
-
 ![](http://prntscr.com/m11q22)
